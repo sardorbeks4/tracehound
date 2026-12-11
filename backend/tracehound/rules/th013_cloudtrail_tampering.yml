@@ -1,0 +1,11 @@
+id: TH-013
+title: CloudTrail logging disabled or deleted
+description: Audit logging was stopped, deleted or had its event selectors changed.
+severity: critical
+attack: {technique: T1562.008, name: "Impair Defenses: Disable or Modify Cloud Logs", tactic: Defense Evasion}
+type: single
+match:
+  source: cloud
+  action: [StopLogging, DeleteTrail, PutEventSelectors, UpdateTrail]
+group_by: [user]
+entities: [user, src_ip]

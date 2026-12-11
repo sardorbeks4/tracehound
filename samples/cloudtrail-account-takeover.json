@@ -1,0 +1,2941 @@
+{
+ "Records": [
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-11-30T09:00:00Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.10",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Success"
+   },
+   "additionalEventData": {
+    "MFAUsed": "Yes"
+   },
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:00:00Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.200",
+   "userAgent": "Mozilla/5.0 (X11; Linux x86_64) Firefox/133.0",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Success"
+   },
+   "additionalEventData": {
+    "MFAUsed": "No"
+   },
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:00:35Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "GetCallerIdentity",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.200",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": null,
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:01:32Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "ListUsers",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.200",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": null,
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:02:26Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "ListAttachedUserPolicies",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.200",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": null,
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:04:26Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "CreateAccessKey",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.200",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": {
+    "userName": "alice"
+   },
+   "responseElements": {
+    "accessKey": {
+     "accessKeyId": "AKIAEXAMPLENEWKEY001",
+     "status": "Active"
+    }
+   },
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:26Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "ListBuckets",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": null,
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:26Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-000.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:28Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-001.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:29Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-002.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:30Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-003.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:31Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-004.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:32Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-005.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:33Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-006.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:34Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-007.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:35Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-008.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:36Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-009.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:37Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-010.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:38Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-011.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:39Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-012.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:40Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-013.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:41Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-014.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:42Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-015.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:43Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-016.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:44Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-017.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:45Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-018.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:46Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-019.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:47Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-020.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:48Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-021.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:49Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-022.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:50Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-023.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:51Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-024.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:52Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-025.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:53Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-026.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:54Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-027.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:55Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-028.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:57Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-029.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:58Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-030.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:08:59Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-031.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:00Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-032.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:01Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-033.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:02Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-034.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:03Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-035.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:03Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-036.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:04Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-037.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:05Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-038.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:06Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-039.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:08Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-040.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:09Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-041.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:10Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-042.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:11Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-043.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:12Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-044.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:13Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-045.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:14Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-046.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:15Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-047.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:16Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-048.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:17Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-049.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:18Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-050.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:18Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-051.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:20Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-052.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:21Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-053.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:22Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-054.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:23Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-055.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:24Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-056.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:25Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-057.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:26Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-058.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:27Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-059.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:28Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-060.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:29Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-061.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:30Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-062.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:31Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-063.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:32Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-064.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:33Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-065.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:34Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-066.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:35Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-067.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:35Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-068.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:37Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-069.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:37Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-070.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:38Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-071.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:39Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-072.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:40Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-073.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:41Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-074.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:42Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-075.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:43Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-076.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:44Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-077.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:45Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-078.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:46Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-079.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:47Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-080.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:48Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-081.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:48Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-082.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:49Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-083.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:50Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-084.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:51Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-085.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:52Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-086.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:53Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-087.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:54Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-088.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:55Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-089.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:56Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-090.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:58Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-091.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:59Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-092.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:09:59Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-093.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:00Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-094.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:01Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-095.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:02Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-096.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:04Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-097.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:05Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-098.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:06Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-099.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:07Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-100.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:08Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-101.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:09Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-102.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:10Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-103.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:11Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-104.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:12Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-105.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:14Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-106.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:15Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-107.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:16Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-108.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:17Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-109.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:18Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-110.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:18Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-111.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:20Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-112.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:21Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-113.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:22Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-114.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:23Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-115.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:24Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q1/ledger-116.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:25Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q2/ledger-117.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:26Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q3/ledger-118.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:10:27Z",
+   "eventSource": "s3.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-finance-reports",
+    "key": "2026/q4/ledger-119.csv"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-12-01T10:11:27Z",
+   "eventSource": "cloudtrail.amazonaws.com",
+   "eventName": "StopLogging",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "203.0.113.201",
+   "userAgent": "aws-cli/2.22.0 Python/3.12.6",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "AKIAEXAMPLENEWKEY001"
+   },
+   "requestParameters": {
+    "name": "org-trail"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  }
+ ]
+}

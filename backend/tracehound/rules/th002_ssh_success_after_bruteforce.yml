@@ -1,0 +1,14 @@
+id: TH-002
+title: Successful SSH login after repeated failures
+description: >
+  A source IP failed SSH authentication at least five times and then logged in
+  successfully within fifteen minutes. The account is likely compromised.
+severity: high
+attack: {technique: T1078, name: Valid Accounts, tactic: Initial Access}
+type: sequence
+group_by: [src_ip]
+window: 15m
+steps:
+  - match: {source: auth, action: ssh_login, outcome: failure}
+    min_count: 5
+  - match: {source: auth, action: ssh_login, outcome: success}

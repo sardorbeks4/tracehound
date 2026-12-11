@@ -1,0 +1,18 @@
+id: TH-006
+title: SQL injection attempt
+description: >
+  An HTTP request carried a classic SQL injection payload (UNION SELECT,
+  boolean tautology, stacked query or time-based blind probe).
+severity: medium
+attack: {technique: T1190, name: Exploit Public-Facing Application, tactic: Initial Access}
+type: single
+match:
+  source: web
+  "fields.url_decoded|regex":
+    - "union(\\s|/\\*.*?\\*/)+(all\\s+)?select"
+    - "'\\s*or\\s+'?\\d+'?\\s*=\\s*'?\\d+"
+    - "\\b(sleep|benchmark|pg_sleep)\\s*\\("
+    - ";\\s*(drop|insert|update|delete)\\s"
+    - "information_schema"
+group_by: [src_ip]
+entities: [src_ip, host]

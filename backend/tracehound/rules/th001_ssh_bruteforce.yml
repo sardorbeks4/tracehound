@@ -1,0 +1,12 @@
+id: TH-001
+title: SSH password brute force
+description: >
+  Ten or more failed SSH logins from one source IP within five minutes.
+severity: medium
+attack: {technique: T1110.001, name: "Brute Force: Password Guessing", tactic: Credential Access}
+type: threshold
+match: {source: auth, action: ssh_login, outcome: failure}
+group_by: [src_ip]
+threshold: 10
+window: 5m
+entities: [src_ip, host]

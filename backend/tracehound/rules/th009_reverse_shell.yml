@@ -1,0 +1,18 @@
+id: TH-009
+title: Reverse shell command line
+description: >
+  A process command line matches a common reverse shell one-liner
+  (bash /dev/tcp, nc -e, python pty spawn with a socket).
+severity: critical
+attack: {technique: T1059.004, name: "Command and Scripting Interpreter: Unix Shell", tactic: Execution}
+type: single
+match:
+  source: endpoint
+  action: process_create
+  "fields.command_line|regex":
+    - "/dev/tcp/\\d+"
+    - "\\bnc(at)?\\b.*\\s-e\\s"
+    - "socket.*connect.*pty\\.spawn|pty\\.spawn.*socket"
+    - "\\bmkfifo\\b.*\\bnc\\b"
+group_by: [host, user]
+entities: [user, host]

@@ -1,0 +1,54 @@
+2026-12-01T07:05:00.000+00:00 bastion01 sshd[5234]: Failed password for alice from 198.51.100.10 port 41582 ssh2
+2026-12-01T07:05:06.000+00:00 bastion01 sshd[5234]: Accepted publickey for alice from 198.51.100.10 port 42373 ssh2
+2026-12-01T07:07:06.000+00:00 bastion01 sudo[5235]:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-01T07:09:00.000+00:00 web02 sshd[6302]: Failed password for ops from 198.51.100.11 port 56223 ssh2
+2026-12-01T07:09:06.000+00:00 web02 sshd[6302]: Accepted publickey for ops from 198.51.100.11 port 51255 ssh2
+2026-12-01T07:11:06.000+00:00 web02 sudo[6303]:   ops : TTY=pts/0 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/tail -n 50 /var/log/syslog
+2026-12-01T07:41:00.000+00:00 web02 sshd[2967]: Accepted publickey for alice from 198.51.100.10 port 56775 ssh2
+2026-12-01T07:42:00.000+00:00 bastion01 sshd[6156]: Accepted publickey for alice from 198.51.100.10 port 47035 ssh2
+2026-12-01T07:43:00.000+00:00 web02 sudo[2968]:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/tail -n 50 /var/log/syslog
+2026-12-01T07:44:00.000+00:00 bastion01 sudo[6157]:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-01T08:15:00.000+00:00 bastion01 sshd[5425]: Accepted publickey for ops from 198.51.100.11 port 42289 ssh2
+2026-12-01T08:16:00.000+00:00 web02 sshd[3245]: Accepted publickey for ops from 198.51.100.11 port 56022 ssh2
+2026-12-01T08:17:00.000+00:00 bastion01 sudo[5426]:   ops : TTY=pts/0 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+2026-12-01T08:18:00.000+00:00 web02 sudo[3246]:   ops : TTY=pts/0 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/tail -n 50 /var/log/syslog
+2026-12-01T08:51:00.000+00:00 web02 sshd[8263]: Accepted publickey for alice from 198.51.100.10 port 58287 ssh2
+2026-12-01T08:52:00.000+00:00 bastion01 sshd[2484]: Accepted publickey for ops from 198.51.100.11 port 58528 ssh2
+2026-12-01T08:53:00.000+00:00 web02 sudo[8264]:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/journalctl -u nginx --since today
+2026-12-01T08:54:00.000+00:00 bastion01 sudo[2485]:   ops : TTY=pts/0 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-01T09:31:00.000+00:00 bastion01 sshd[6727]: Accepted publickey for alice from 198.51.100.10 port 59187 ssh2
+2026-12-01T09:33:00.000+00:00 bastion01 sudo[6728]:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/tail -n 50 /var/log/syslog
+2026-12-01T09:33:00.000+00:00 web02 sshd[6869]: Accepted publickey for ops from 198.51.100.11 port 56275 ssh2
+2026-12-01T09:35:00.000+00:00 web02 sudo[6870]:   ops : TTY=pts/0 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/tail -n 50 /var/log/syslog
+2026-12-01T10:05:00.000+00:00 bastion01 sshd[2381]: Failed password for alice from 198.51.100.10 port 58240 ssh2
+2026-12-01T10:05:06.000+00:00 bastion01 sshd[2381]: Accepted publickey for alice from 198.51.100.10 port 44363 ssh2
+2026-12-01T10:06:00.000+00:00 web02 sshd[4211]: Failed password for alice from 198.51.100.10 port 55535 ssh2
+2026-12-01T10:06:06.000+00:00 web02 sshd[4211]: Accepted publickey for alice from 198.51.100.10 port 42129 ssh2
+2026-12-01T10:07:06.000+00:00 bastion01 sudo[2382]:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/journalctl -u nginx --since today
+2026-12-01T10:08:06.000+00:00 web02 sudo[4212]:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-01T10:46:00.000+00:00 web02 sshd[4331]: Accepted publickey for ops from 198.51.100.11 port 52641 ssh2
+2026-12-01T10:48:00.000+00:00 bastion01 sshd[6429]: Accepted publickey for alice from 198.51.100.10 port 43859 ssh2
+2026-12-01T10:48:00.000+00:00 web02 sudo[4332]:   ops : TTY=pts/0 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/journalctl -u nginx --since today
+2026-12-01T10:50:00.000+00:00 bastion01 sudo[6430]:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/journalctl -u nginx --since today
+2026-12-01T11:19:00.000+00:00 web02 sshd[4911]: Accepted publickey for ops from 198.51.100.11 port 45506 ssh2
+2026-12-01T11:21:00.000+00:00 web02 sudo[4912]:   ops : TTY=pts/0 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-01T11:27:00.000+00:00 bastion01 sshd[2844]: Accepted publickey for alice from 198.51.100.10 port 59057 ssh2
+2026-12-01T11:29:00.000+00:00 bastion01 sudo[2845]:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+2026-12-01T12:01:00.000+00:00 bastion01 sshd[6487]: Accepted publickey for alice from 198.51.100.10 port 42057 ssh2
+2026-12-01T12:03:00.000+00:00 bastion01 sudo[6488]:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-01T12:03:00.000+00:00 web02 sshd[3787]: Accepted publickey for alice from 198.51.100.10 port 49418 ssh2
+2026-12-01T12:05:00.000+00:00 web02 sudo[3788]:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+2026-12-01T12:36:00.000+00:00 web02 sshd[5202]: Accepted publickey for ops from 198.51.100.11 port 56269 ssh2
+2026-12-01T12:38:00.000+00:00 web02 sudo[5203]:   ops : TTY=pts/0 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-01T12:42:00.000+00:00 bastion01 sshd[6066]: Accepted publickey for alice from 198.51.100.10 port 57423 ssh2
+2026-12-01T12:44:00.000+00:00 bastion01 sudo[6067]:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/tail -n 50 /var/log/syslog
+2026-12-01T13:12:00.000+00:00 web02 sshd[5290]: Failed password for ops from 198.51.100.11 port 58004 ssh2
+2026-12-01T13:12:06.000+00:00 web02 sshd[5290]: Accepted publickey for ops from 198.51.100.11 port 49104 ssh2
+2026-12-01T13:14:06.000+00:00 web02 sudo[5291]:   ops : TTY=pts/0 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+2026-12-01T13:15:00.000+00:00 bastion01 sshd[6796]: Failed password for ops from 198.51.100.11 port 54849 ssh2
+2026-12-01T13:15:06.000+00:00 bastion01 sshd[6796]: Accepted publickey for ops from 198.51.100.11 port 51848 ssh2
+2026-12-01T13:17:06.000+00:00 bastion01 sudo[6797]:   ops : TTY=pts/0 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/journalctl -u nginx --since today
+2026-12-01T13:50:00.000+00:00 bastion01 sshd[7726]: Accepted publickey for alice from 198.51.100.10 port 47998 ssh2
+2026-12-01T13:52:00.000+00:00 bastion01 sudo[7727]:   alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-01T13:53:00.000+00:00 web02 sshd[7786]: Accepted publickey for ops from 198.51.100.11 port 53608 ssh2
+2026-12-01T13:55:00.000+00:00 web02 sudo[7787]:   ops : TTY=pts/0 ; PWD=/home/ops ; USER=root ; COMMAND=/usr/bin/journalctl -u nginx --since today

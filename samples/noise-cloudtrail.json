@@ -1,0 +1,406 @@
+{
+ "Records": [
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-11-28T10:00:00Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.10",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Success"
+   },
+   "additionalEventData": {
+    "MFAUsed": "Yes"
+   },
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-11-28T10:05:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "ListBuckets",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.10",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-marketing"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-11-28T10:06:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.10",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-marketing"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-11-28T10:07:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.10",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-marketing"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-11-28T10:08:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.10",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-marketing"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-11-28T10:09:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "ListBuckets",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.10",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-marketing"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-11-29T10:00:00Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.10",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Success"
+   },
+   "additionalEventData": {
+    "MFAUsed": "Yes"
+   },
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-11-29T10:05:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.10",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-marketing"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-11-29T10:06:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "ListBuckets",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.10",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-marketing"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-11-29T10:07:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "ListBuckets",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.10",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-marketing"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-11-29T10:08:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.10",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-marketing"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-11-29T10:09:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "ListBuckets",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.10",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-marketing"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-11-30T10:00:00Z",
+   "eventSource": "signin.amazonaws.com",
+   "eventName": "ConsoleLogin",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.10",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": null,
+   "responseElements": {
+    "ConsoleLogin": "Success"
+   },
+   "additionalEventData": {
+    "MFAUsed": "Yes"
+   },
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-11-30T10:05:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.10",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-marketing"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-11-30T10:06:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.10",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-marketing"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-11-30T10:07:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "DescribeInstances",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.10",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-marketing"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-11-30T10:08:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "ListBuckets",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.10",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-marketing"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  },
+  {
+   "eventVersion": "1.09",
+   "eventTime": "2026-11-30T10:09:00Z",
+   "eventSource": "ec2.amazonaws.com",
+   "eventName": "GetObject",
+   "awsRegion": "us-east-1",
+   "sourceIPAddress": "198.51.100.10",
+   "userAgent": "console.amazonaws.com",
+   "userIdentity": {
+    "type": "IAMUser",
+    "userName": "alice",
+    "arn": "arn:aws:iam::111122223333:user/alice",
+    "accountId": "111122223333",
+    "accessKeyId": "ASIAEXAMPLEALICE0001"
+   },
+   "requestParameters": {
+    "bucketName": "acme-marketing"
+   },
+   "responseElements": null,
+   "additionalEventData": null,
+   "recipientAccountId": "111122223333"
+  }
+ ]
+}

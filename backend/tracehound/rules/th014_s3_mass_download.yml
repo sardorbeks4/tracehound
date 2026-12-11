@@ -1,0 +1,11 @@
+id: TH-014
+title: Mass S3 object download
+description: One identity downloaded 50 or more S3 objects within five minutes.
+severity: high
+attack: {technique: T1530, name: Data from Cloud Storage, tactic: Collection}
+type: threshold
+match: {source: cloud, action: GetObject, outcome: success}
+group_by: [user]
+threshold: 50
+window: 5m
+entities: [user, src_ip]
