@@ -1,0 +1,15 @@
+id: TH-008
+title: Web shell command execution
+description: >
+  A request passed an OS command to a server-side script and got HTTP 200,
+  which points to a working web shell.
+severity: critical
+attack: {technique: T1505.003, name: "Server Software Component: Web Shell", tactic: Persistence}
+type: single
+match:
+  source: web
+  fields.status: 200
+  "fields.query|regex": "(^|&)(cmd|exec|command|c)=[^&]+"
+  "fields.path|regex": "\\.(php|jsp|aspx?)$"
+group_by: [src_ip, host]
+entities: [src_ip, host]

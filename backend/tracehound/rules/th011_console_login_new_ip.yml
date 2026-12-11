@@ -1,0 +1,12 @@
+id: TH-011
+title: Cloud console login from a never-seen IP
+description: >
+  An IAM user signed in to the AWS console from a source IP that is not in
+  their baseline. Combined with no MFA this is a strong account takeover signal.
+severity: medium
+attack: {technique: T1078.004, name: "Valid Accounts: Cloud Accounts", tactic: Initial Access}
+type: new_value
+match: {source: cloud, action: ConsoleLogin, outcome: success}
+group_by: [user]
+field: src_ip
+entities: [user, src_ip]

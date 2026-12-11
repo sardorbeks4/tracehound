@@ -1,0 +1,17 @@
+services:
+  api:
+    build: ./backend
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - TRACEHOUND_TRIAGE=${TRACEHOUND_TRIAGE:-auto}
+      - TRACEHOUND_MODEL=${TRACEHOUND_MODEL:-claude-opus-5-5}
+    volumes:
+      - tracehound-data:/data
+  ui:
+    build: ./frontend
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      - api
+volumes:
+  tracehound-data:

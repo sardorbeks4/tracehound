@@ -1,0 +1,11 @@
+id: TH-004
+title: Crontab modified
+description: >
+  A crontab was replaced or edited. Attackers use cron jobs to keep access
+  after a reboot or a password change.
+severity: medium
+attack: {technique: T1053.003, name: "Scheduled Task/Job: Cron", tactic: Persistence}
+type: single
+match: {source: auth, action: cron_modified}
+group_by: [user, host]
+entities: [user, host]

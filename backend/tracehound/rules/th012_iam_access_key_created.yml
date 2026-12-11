@@ -1,0 +1,11 @@
+id: TH-012
+title: IAM access key created
+description: >
+  A new long-lived IAM access key was created. Attackers create keys to keep
+  API access after the console password is reset.
+severity: high
+attack: {technique: T1098.001, name: "Account Manipulation: Additional Cloud Credentials", tactic: Persistence}
+type: single
+match: {source: cloud, action: CreateAccessKey, outcome: success}
+group_by: [user]
+entities: [user, src_ip]

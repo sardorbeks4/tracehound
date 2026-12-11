@@ -1,0 +1,12 @@
+id: TH-015
+title: Account added to local Administrators
+description: A user was added to a privileged local group (Windows event 4732).
+severity: high
+attack: {technique: T1098, name: Account Manipulation, tactic: Persistence}
+type: single
+match:
+  source: endpoint
+  action: group_member_added
+  "fields.group_name|regex": "^(administrators|domain admins|remote desktop users)$"
+group_by: [host]
+entities: [user, host]

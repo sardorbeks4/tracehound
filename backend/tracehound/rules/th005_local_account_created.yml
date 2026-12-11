@@ -1,0 +1,11 @@
+id: TH-005
+title: Local account created
+description: A new local user account was created on a host.
+severity: medium
+attack: {technique: T1136.001, name: "Create Account: Local Account", tactic: Persistence}
+type: single
+match:
+  - {source: auth, action: user_created}
+  - {source: endpoint, action: user_created}
+group_by: [host]
+entities: [host]

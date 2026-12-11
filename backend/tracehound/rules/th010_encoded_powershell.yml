@@ -1,0 +1,13 @@
+id: TH-010
+title: Encoded PowerShell command
+description: PowerShell was started with a Base64-encoded command, a common way to hide payloads.
+severity: high
+attack: {technique: T1059.001, name: "Command and Scripting Interpreter: PowerShell", tactic: Execution}
+type: single
+match:
+  source: endpoint
+  action: process_create
+  "fields.image|regex": "powershell(\\.exe)?$|pwsh(\\.exe)?$"
+  "fields.command_line|regex": "\\s-(e|en|enc|enco|encod|encode|encoded|encodedcommand)\\s+[A-Za-z0-9+/=]{16,}"
+group_by: [host, user]
+entities: [user, host]

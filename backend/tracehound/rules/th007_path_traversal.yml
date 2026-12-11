@@ -1,0 +1,14 @@
+id: TH-007
+title: Path traversal attempt
+description: An HTTP request tried to escape the web root (../ or a sensitive file path).
+severity: medium
+attack: {technique: T1190, name: Exploit Public-Facing Application, tactic: Initial Access}
+type: single
+match:
+  source: web
+  "fields.url_decoded|regex":
+    - "\\.\\./"
+    - "/etc/(passwd|shadow)"
+    - "\\\\windows\\\\win\\.ini"
+group_by: [src_ip]
+entities: [src_ip, host]

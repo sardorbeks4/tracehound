@@ -1,0 +1,14 @@
+id: TH-003
+title: Interactive root shell through sudo
+description: >
+  A user ran an interactive shell or su as root through sudo, which bypasses
+  per-command sudo auditing.
+severity: high
+attack: {technique: T1548.003, name: "Abuse Elevation Control Mechanism: Sudo and Sudo Caching", tactic: Privilege Escalation}
+type: single
+match:
+  source: auth
+  action: sudo
+  fields.target_user: root
+  "fields.command|regex": '(^|/)(bash|sh|zsh|dash|su)(\s+-|\s*$)|^/usr/bin/su\b'
+group_by: [user, host]
