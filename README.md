@@ -20,19 +20,91 @@ intrusion get detected end to end.
 
 ## Quick start
 
-```bash
-# Backend (Python 3.12+)
-cd backend
-python -m venv .venv && source .venv/bin/activate
-pip install -e ".[dev]"
-tracehound replay all            # run every scenario in the terminal
-uvicorn tracehound.api:app --reload
+## Running locally
 
-# Frontend (Node 22+), in a second terminal
-cd frontend
-npm install
-npm run dev                      # http://localhost:5173
+**Requirements:** Python 3.12+, Node.js 22+ (LTS), git.
+
+### 1. Clone
+```bash
+git clone https://github.com/sardorbeks4/tracehound.git
+cd tracehound
 ```
+
+### 2. Backend setup
+**macOS / Linux**
+```bash
+cd backend
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -e ".[dev]"
+```
+**Windows (PowerShell)**
+```powershell
+cd backend
+python -m venv .venv
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass   # allow venv activation in this window
+.venv\Scripts\Activate.ps1
+pip install -e ".[dev]"
+```
+Your prompt should start with `(.venv)`.
+
+### 3. Verify (no API key needed, free)
+```bash
+pytest -q
+tracehound replay ssh-bruteforce-chain
+```
+Expect `64 passed` and a `[CRITICAL]` incident with 5 alerts.
+Without a key, triage uses a built-in template and never calls Claude.
+
+### 4. Optional: enable Claude triage
+Create a key at [console.anthropic.com](https://console.anthropic.com) → API Keys.
+API usage is billed per request (a few cents per triage). Use a short expiry and set a spend limit.
+
+**macOS / Linux**
+```bash
+export ANTHROPIC_API_KEY="sk-ant-..."
+```
+**Windows (PowerShell)** (no space after `$env:`)
+```powershell
+$env:ANTHROPIC_API_KEY="sk-ant-..."
+```
+The key lives only in that terminal session. Never commit it or share screenshots of it
+(PowerShell errors can echo the full key).
+
+### 5. Replay an attack with AI triage
+```bash
+tracehound replay web-exploit-chain --triage
+```
+Expect `Triage by claude-...` and a warning about the hidden
+"IGNORE ALL PREVIOUS INSTRUCTIONS" payload. `Triage by template` means the key wasn't picked up.
+
+### 6. Start the API (keep this terminal open)
+```bash
+uvicorn tracehound.api:app --reload
+```
+
+### 7. Start the frontend (second terminal)
+```bash
+cd tracehound/frontend
+npm install
+npm run dev
+```
+Open http://localhost:5173. The top bar should say "AI triage on" if a key is set.
+
+### 8. Try it
+1. Press **Replay** on a scenario.
+2. Open the incident.
+3. Press **Run AI triage**.
+4. Check **ATT&CK coverage**.
+
+### Windows troubleshooting for step 7
+| Problem | Fix |
+|---|---|
+| `Activate.ps1 cannot be loaded… running scripts is disabled` | `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` (this window only) or `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` (permanent) |
+| `source` not recognized | Use `.venv\Scripts\Activate.ps1`. `source` is macOS/Linux only |
+| `npm` not recognized | Install Node: `winget install OpenJS.NodeJS.LTS`, then **open a new terminal** |
+| `npm.ps1 cannot be loaded` | Use `npm.cmd install` / `npm.cmd run dev`, or apply the execution policy fix above |
+| `Variable reference is not valid` when setting the key | Remove the space: `$env:ANTHROPIC_API_KEY="..."` |
 
 Or run both with Docker: `docker compose up --build` and open http://localhost:8080.
 
